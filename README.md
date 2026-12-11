@@ -56,7 +56,7 @@ Power Query was used for data cleaning and transformation to prepare the raw dat
 
 ## 📷 Dashboard Preview
 
-![Coffee Shop Sales Analysis Dashboard](Dashboard.png)
+![Coffee Shop Sales Analysis Dashboard](Coffee Shop Sales Analysis Dashboard.png)
 
 ## 📂 Project Files
 
