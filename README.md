@@ -69,7 +69,7 @@ Power Query was used for data cleaning and transformation to prepare the raw dat
 
 Aspiring Data Analyst
 
-Skills: Microsoft Excel | Power Query | MySQL | Java
+Skills: Microsoft Excel | Power Query |
 
 ---
 
